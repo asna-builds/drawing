@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRAWING APP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DRAWING APP</h1>
+        </header>
+        
+        <div class="toolbar">
+            <div class="tool-group">
+                <label>Tools:</label>
+                <button id="brushBtn" class="btn btn-tool active">✏️ Brush</button>
+                <button id="bucketBtn" class="btn btn-tool">🪣 Fill</button>
+                <button id="textBtn" class="btn btn-tool">📝 Text</button>
+                <button id="lineBtn" class="btn btn-tool">📏 Line</button>
+                <button id="rectangleBtn" class="btn btn-tool">⬜ Rectangle</button>
+                <button id="circleBtn" class="btn btn-tool">⭕ Circle</button>
+                <button id="triangleBtn" class="btn btn-tool">🔺 Triangle</button>
+                <button id="starBtn" class="btn btn-tool">⭐ Star</button>
+                <button id="arrowBtn" class="btn btn-tool">➡️ Arrow</button>
+            </div>
+            
+            <div class="tool-group">
+                <label for="colorPicker">Color:</label>
+                <input type="color" id="colorPicker" value="#000000">
+            </div>
+            
+            <div class="tool-group">
+                <label for="brushSize">Size: <span id="brushValue">5</span>px</label>
+                <input type="range" id="brushSize" min="1" max="50" value="5">
+            </div>
+            
+            <div class="tool-group">
+                <button id="clearBtn" class="btn btn-clear">🗑️ Clear</button>
+                <button id="saveBtn" class="btn btn-save">💾 Save</button>
+            </div>
+        </div>
+        
+        <div class="canvas-container">
+            <canvas id="drawingCanvas"></canvas>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
